@@ -1,0 +1,10 @@
+# Ignore password file
+user_passwords.txt
+
+# Ignore OS-generated files
+*.DS_Store
+*.swp
+
+# Ignore logs (if any)
+*.log
+
